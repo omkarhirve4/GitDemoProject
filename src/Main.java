@@ -77,7 +77,7 @@ public static void main(String args[])
 	 {
 		 if(name.length()>=5)
 		 {
-		 System.out.println("Your password is Strong");
+		 System.out.println("Your password is Strong updated code");
 		 }
 		 else
 		 {
